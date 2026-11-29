@@ -1,5 +1,7 @@
 # mcp
 
-Folder-level MCP config for Port incremental sync tests.
+Folder-level MCP configuration for sync tests.
 
-See `.mcp.json` in this folder and the root `.mcp.json`.
+See `.mcp.json` here and root `.mcp.json`.
+
+Refreshed 2026-11-29T10:36Z.
