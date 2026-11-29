@@ -3,14 +3,14 @@
     "GitLab": {
       "type": "http",
       "url": "https://gitlab.com/api/v4/mcp",
-      "description": "Folder GitLab MCP for Port sync (2026-11-29T10:36Z)"
+      "description": "Folder GitLab MCP for Port sync (2026-11-29T10:41Z)"
     },
     "demo-folder": {
       "command": "node",
       "args": ["server.js"],
       "env": {
         "PLUGIN_ENV": "folder-test",
-        "PLUGIN_REFRESH": "2026-11-29T10:36Z"
+        "PLUGIN_REFRESH": "2026-11-29T10:41Z"
       }
     }
   }

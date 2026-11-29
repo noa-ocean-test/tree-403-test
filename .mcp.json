@@ -5,13 +5,13 @@
       "args": ["${CLAUDE_PLUGIN_ROOT}/server.js"],
       "env": {
         "PLUGIN_ENV": "test",
-        "PLUGIN_REFRESH": "2026-11-29T10:36Z"
+        "PLUGIN_REFRESH": "2026-11-29T10:41Z"
       }
     },
     "GitLab": {
       "type": "http",
       "url": "https://gitlab.com/api/v4/mcp",
-      "description": "Root GitLab MCP refreshed 2026-11-29T10:36Z"
+      "description": "Root GitLab MCP refreshed 2026-11-29T10:41Z"
     }
   }
 }
