@@ -1,9 +1,10 @@
 {
   "name": "tree-403-test",
   "description": "Test plugin for Port incremental sync on GitHub",
-  "version": "0.7.0",
+  "version": "0.9.1",
   "author": {
     "name": "Noa"
   },
-  "updated": "2026-11-11T16:06Z"
+  "updated": "2026-11-30T16:52Z",
+  "releaseTag": "v0.1.31"
 }
