@@ -1,9 +1,10 @@
 {
   "name": "tree-403-test-antigravity",
   "description": "Antigravity/Gemini extension manifest for GitHub PLUGIN_MANIFEST_PATHS sync",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Noa"
   },
-  "updated": "2026-11-18T13:32Z"
+  "updated": "2026-11-30T16:52Z",
+  "releaseTag": "v0.1.31"
 }
